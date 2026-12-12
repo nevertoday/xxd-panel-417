@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 417｜Carved Pair Still Life: keeps the photograph above and turns its subject below into two equally sized real objects, one cut open and one whole, paired symmetrically on a clean bright white ground. A simplified negative silhouette is shallowly carved into the whole object’s skin to reveal its inner colour, so the form appears through the cut rather than paint. Colour comes from the objects, with related outer and inner hues defining the shape through value contrast. The pair sits small at the centre with generous white space, a concrete object title carved on the cut face, one casual note nearby and a curved line of small lettering at lower left. The mood is playful, fresh, warm and deadpan. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-417 or asks for carved negative silhouettes or paired cut-and-whole still life from a photo.",
+  "short_description": "削刻双物：把照片主体刻成成对实物静物，留出大面积白底",
+  "zh-CN": {
+    "name": "削刻双物",
+    "tagline": "把照片主体转成一剖一整的成对实物静物。",
+    "look": "上半保留原照片的真实摄影风貌。下半是洁净亮白底上的静物摄影：两件同样大小的实物对称并置，一件剖开、一件完整；完整物件表皮被浅浅削刻出主体的概括负形，露出内层本色，像是由刀刻显形而非绘出。颜色取自物件本身，随照片变化，外层与内层用同类色的明度反差显出图形。成对物件只占下半中央一小块，周围留白明显更多；剖面上浅刻具体物件标题，旁边有一句随手记，左下配一行弧形小字。",
+    "traits": [
+      "一剖一整的成对实物",
+      "表皮浅刻负形剪影",
+      "同类色明度反差",
+      "洁净亮白底与大留白",
+      "冷幽默随手记"
+    ],
+    "good": [
+      "轮廓清楚的单件物品：一把椅子、一只水壶",
+      "形状鲜明的食物或植物：柠檬、仙人掌、一朵花",
+      "外形简洁的动物或小建筑：一只狗、一座灯塔"
+    ],
+    "poor": [
+      "主体很多或彼此遮挡的拥挤场景",
+      "需要保留复杂背景与细碎纹理的照片",
+      "要求彩绘图案、装饰留白或感悟式文案的需求"
+    ]
+  },
+  "en": {
+    "name": "Carved Pair Still Life",
+    "tagline": "Turns the photographed subject into a paired still life, one object cut open and one whole.",
+    "look": "The upper half keeps the photograph's true photographic look. Below, two equally sized real objects sit symmetrically on a clean bright white ground, one cut open and one whole. A simplified negative silhouette is carved shallowly into the whole object's skin to reveal its inner colour, so the form appears through the cut rather than paint. The hues come from the objects and shift with the photograph; related outer and inner colours define the shape through value contrast. The pair occupies only a small area at the centre, with much more white space around it. A concrete object title is carved into the cut face, one casual note sits nearby, and a small curved line of lettering rests at lower left.",
+    "traits": [
+      "Paired cut and whole objects",
+      "Shallow-carved negative silhouette",
+      "Related-colour value contrast",
+      "Bright white ground and open space",
+      "Deadpan handwritten note"
+    ],
+    "good": [
+      "A single object with a clear shape: an armchair, a kettle",
+      "Distinctive food or plants: a lemon, a cactus, one flower",
+      "A simply shaped animal or small building: one dog, a lighthouse"
+    ],
+    "poor": [
+      "Crowded scenes with many overlapping subjects",
+      "Photos that depend on a complex background or fine detail",
+      "Requests for painted graphics, decorated empty space or reflective copy"
+    ]
+  },
+  "ja": {
+    "name": "彫りの対の静物",
+    "tagline": "写真の主題を、断面と丸ごとの実物を並べた静物に置き換えます。",
+    "look": "上半分には元の写真の写実的な雰囲気が残ります。下半分は明るく白い背景の静物写真で、同じ大きさの実物を二つ、中央軸に沿って対称に並べます。一つは断面、もう一つは丸ごとで、丸ごとの表皮を浅く削り、主題を簡潔な負形のシルエットとして表して内側の色を見せます。絵の具で描くのではなく、刃物で削って形を出したように見えます。色は物そのものの色を写真に合わせて使い、外側と内側の近い色の明度差で形を際立たせます。二つの物は下半分の中央に小さくまとまり、周囲には白い余白が広がります。断面には具体的な物の題名を浅く刻み、そばに短いひとこと、左下に小さな弧状の文字を添えます。",
+    "traits": [
+      "断面と丸ごとの実物の対",
+      "表皮を浅く削った負形",
+      "近い色相の明度差",
+      "明るい白地と広い余白",
+      "淡々としたひとこと"
+    ],
+    "good": [
+      "輪郭のわかりやすい一つの物：椅子、やかん",
+      "形が印象的な食べ物や植物：レモン、サボテン、一輪の花",
+      "単純な形の動物や小さな建物：犬一匹、灯台"
+    ],
+    "poor": [
+      "主題が多く、互いに重なる混雑した場面",
+      "複雑な背景や細かな質感を残したい写真",
+      "彩色した模様や余白の装飾、感想文を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "깎아낸 한쌍 정물",
+    "tagline": "사진 속 주제를 반쪽과 온전한 실물 한 쌍의 정물로 바꿉니다.",
+    "look": "위쪽 절반에는 원래 사진의 사실적인 모습이 남습니다. 아래쪽은 깨끗하고 밝은 흰 바탕의 정물 사진으로, 크기가 같은 실물 두 개를 중심축에 맞춰 대칭으로 놓습니다. 하나는 단면을 보이고 다른 하나는 온전한 형태이며, 온전한 물체의 겉면을 얕게 깎아 주제를 단순한 음형 실루엣으로 드러내고 안쪽 고유의 색을 보여줍니다. 그림을 칠한 듯하기보다 칼로 깎아 형태를 낸 듯 보입니다. 색은 물체 본래의 색에서 가져와 사진에 따라 달라지고, 서로 가까운 겉색과 속색의 명도 차이가 형태를 드러냅니다. 두 물체는 아래쪽 중앙의 작은 공간만 차지하고 주변에는 흰 여백이 넉넉합니다. 단면에는 구체적인 사물 이름을 얕게 새기고, 곁에 짧은 메모를 두며 왼쪽 아래에는 작은 곡선 글줄을 놓습니다.",
+    "traits": [
+      "단면과 온전한 물체 한 쌍",
+      "겉면에 얕게 깎은 음형",
+      "유사색의 명도 대비",
+      "밝은 흰 바탕과 넓은 여백",
+      "건조한 한마디 메모"
+    ],
+    "good": [
+      "윤곽이 분명한 단일 사물: 안락의자, 주전자",
+      "형태가 뚜렷한 음식이나 식물: 레몬, 선인장, 꽃 한 송이",
+      "단순한 형태의 동물이나 작은 건물: 개 한 마리, 등대"
+    ],
+    "poor": [
+      "주체가 많고 서로 겹치는 복잡한 장면",
+      "복잡한 배경과 세밀한 질감이 중요한 사진",
+      "채색 무늬, 여백 장식, 감상적인 문구를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "طبيعة زوجية منحوتة",
+    "tagline": "يحوّل موضوع الصورة إلى مشهد ساكن من غرضين، أحدهما مقطوع والآخر كامل.",
+    "look": "يحافظ النصف العلوي على المظهر الفوتوغرافي للصورة. أما النصف السفلي فيعرض طبيعة ساكنة على أرضية بيضاء ناصعة، فيها غرضان حقيقيان متساويا الحجم ومتقابلان بتناظر: أحدهما مقطوع والآخر كامل. يُحفر على سطح الغرض الكامل شكل ظلي مبسط للموضوع، فيكشف لونه الداخلي ويبدو كأنه ناتج عن النحت بالسكين لا عن الرسم. تأتي الألوان من الأغراض نفسها وتتغير مع الصورة، ويُظهر فرق القيمة بين لونين متقاربين في الخارج والداخل هيئة الشكل. يشغل الزوج مساحة صغيرة في وسط الجزء السفلي، وتحيط به مساحة بيضاء واسعة. يُنقش عنوان مأخوذ من غرض ملموس على سطح القطع بخفة، وتجاوره ملاحظة عفوية، مع سطر صغير من الكتابة المنحنية في الأسفل إلى اليسار.",
+    "traits": [
+      "غرضان متقابلان، مقطوع وكامل",
+      "شكل ظلي محفور على السطح",
+      "تباين القيمة بين لونين متقاربين",
+      "أرضية بيضاء ومساحة فارغة واسعة",
+      "ملاحظة جافة قصيرة"
+    ],
+    "good": [
+      "غرض منفرد ذو محيط واضح: كرسي بذراعين، إبريق",
+      "طعام أو نبات ذو شكل مميز: ليمونة، صبار، زهرة واحدة",
+      "حيوان أو مبنى صغير بسيط الهيئة: كلب واحد، منارة"
+    ],
+    "poor": [
+      "مشاهد مزدحمة كثيرة العناصر المتداخلة",
+      "صور تعتمد على خلفية معقدة أو تفاصيل دقيقة",
+      "طلب زخارف مرسومة أو تزيين الفراغ أو عبارات تأملية"
+    ]
+  }
+}
